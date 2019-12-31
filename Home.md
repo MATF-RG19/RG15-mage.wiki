@@ -1,1 +1,1 @@
-Welcome to the RG15-mage wiki!
+Petar Rondovic 167/2017
